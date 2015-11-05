@@ -1,4 +1,4 @@
-This set of notes was taken from an instance on AWS where zabbix was installed from the AWS linux AMI
+[root@ip-172-31-21-241 centos]# cat install-history 
 
     1  cat /etc/passwd
     2  pwd
