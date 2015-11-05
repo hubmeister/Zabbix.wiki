@@ -1,5 +1,6 @@
 This set of notes was taken from an instance on AWS where zabbix was installed from the AWS linux AMI
-   1  cat /etc/passwd
+
+    1  cat /etc/passwd
     2  pwd
     3  systemctl status firewalld.service
     4  vi /etc/selinux/config
